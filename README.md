@@ -22,6 +22,7 @@ The report is [`report.pdf`](report.pdf).
 | `c4/mcts.py` | AlphaGo-style PUCT search with leaf evaluation `(1-λ)·v + λ·z`. |
 | `c4/experiments.py` | Perfect-move accuracy on the test set (with bootstrap CIs) and head-to-head matches. |
 | `c4/analyze.py` | Builds every figure and `results/summary.json` from the saved results. |
+| `c4/qual_fig.py` | Draws the qualitative example (one test position, solver verdicts, each search's move). |
 | `configs/` | Exact experiment configurations. |
 | `results/` | Raw results (per-position moves and correctness) and `summary.json`. |
 | `models/` | Trained networks. |
@@ -51,9 +52,16 @@ python -m c4.experiments accuracy --name E1 --configs configs/e1.json        # c
 python -m c4.experiments accuracy --name E2 --configs configs/e2.json        # λ sweep, seed 0
 ./run_rest.sh                                                                # seed 1, medium net, budgets, matches
 python -m c4.analyze                                                         # figures + results/summary.json
+python -m c4.qual_fig                                                        # qualitative example figure
 ```
 Seeds: data generation workers 1000/1001 (training) and 1100/1101 (test); network seeds 0 and 1; rollout seeds
 are derived from the experiment seed and worker id, so every run is deterministic on the same machine.
+
+## Data, models, hyperparameters, compute
+- **Data.** `data/solver_positions.npz`: 70,873 positions (10-34 stones) with the solver value of every column; 95%/5% train/validation for the policy network. `data/selfplay.npz`: 63,000 self-play positions (one per game) with outcome z; 3,000 held out for validation. `data/test_positions.npz`: fresh decision positions never seen in training; the first 2,000 are the test set.
+- **Models.** Policy and value networks: 4 conv layers (64 channels, 3x3) on two 6x7 input planes; policy head -> 7 logits, value head -> tanh.
+- **Hyperparameters.** Adam, lr 1e-3 with cosine decay, weight decay 1e-4, batch 256. Policy: 12 epochs. Value: 4,680 steps for every data size (2k / 10k / 60k games). Search: c_puct = 1.5, one rollout per leaf, 200 simulations unless stated.
+- **Compute.** One 2-core CPU, no GPU. Whole pipeline about 4 hours.
 
 ## Main result
 See `results/summary.json` and the report. In short: mixing value network and rollouts beats either alone,
