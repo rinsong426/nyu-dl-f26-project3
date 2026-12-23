@@ -1,0 +1,92 @@
+{
+ "mcts_strong_lam0.0_sims25": {
+  "type": "mcts",
+  "lam": 0.0,
+  "sims": 25,
+  "value": "models/value_strong_s0.pt"
+ },
+ "mcts_weak_lam0.0_sims25": {
+  "type": "mcts",
+  "lam": 0.0,
+  "sims": 25,
+  "value": "models/value_weak_s0.pt"
+ },
+ "mcts_strong_lam0.5_sims25": {
+  "type": "mcts",
+  "lam": 0.5,
+  "sims": 25,
+  "value": "models/value_strong_s0.pt"
+ },
+ "mcts_weak_lam0.5_sims25": {
+  "type": "mcts",
+  "lam": 0.5,
+  "sims": 25,
+  "value": "models/value_weak_s0.pt"
+ },
+ "mcts_none_lam1.0_sims25": {
+  "type": "mcts",
+  "lam": 1.0,
+  "sims": 25,
+  "value": "models/value_strong_s0.pt"
+ },
+ "mcts_strong_lam0.0_sims100": {
+  "type": "mcts",
+  "lam": 0.0,
+  "sims": 100,
+  "value": "models/value_strong_s0.pt"
+ },
+ "mcts_weak_lam0.0_sims100": {
+  "type": "mcts",
+  "lam": 0.0,
+  "sims": 100,
+  "value": "models/value_weak_s0.pt"
+ },
+ "mcts_strong_lam0.5_sims100": {
+  "type": "mcts",
+  "lam": 0.5,
+  "sims": 100,
+  "value": "models/value_strong_s0.pt"
+ },
+ "mcts_weak_lam0.5_sims100": {
+  "type": "mcts",
+  "lam": 0.5,
+  "sims": 100,
+  "value": "models/value_weak_s0.pt"
+ },
+ "mcts_none_lam1.0_sims100": {
+  "type": "mcts",
+  "lam": 1.0,
+  "sims": 100,
+  "value": "models/value_strong_s0.pt"
+ },
+ "mcts_strong_lam0.0_sims400": {
+  "type": "mcts",
+  "lam": 0.0,
+  "sims": 400,
+  "value": "models/value_strong_s0.pt"
+ },
+ "mcts_weak_lam0.0_sims400": {
+  "type": "mcts",
+  "lam": 0.0,
+  "sims": 400,
+  "value": "models/value_weak_s0.pt"
+ },
+ "mcts_strong_lam0.5_sims400": {
+  "type": "mcts",
+  "lam": 0.5,
+  "sims": 400,
+  "value": "models/value_strong_s0.pt"
+ },
+ "mcts_weak_lam0.5_sims400": {
+  "type": "mcts",
+  "lam": 0.5,
+  "sims": 400,
+  "value": "models/value_weak_s0.pt"
+ },
+ "mcts_none_lam1.0_sims400": {
+  "type": "mcts",
+  "lam": 1.0,
+  "sims": 400,
+  "value": "models/value_strong_s0.pt"
+ }
+}

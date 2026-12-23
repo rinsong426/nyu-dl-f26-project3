@@ -1,0 +1,11 @@
+[value n=60000] step 468/4680 train 0.905 held-out(self-play z) 0.890 vs true value: mse 0.671
+[value n=60000] step 936/4680 train 0.853 held-out(self-play z) 0.879 vs true value: mse 0.606
+[value n=60000] step 1404/4680 train 0.850 held-out(self-play z) 0.870 vs true value: mse 0.688
+[value n=60000] step 1872/4680 train 0.849 held-out(self-play z) 0.862 vs true value: mse 0.614
+[value n=60000] step 2340/4680 train 0.898 held-out(self-play z) 0.865 vs true value: mse 0.734
+[value n=60000] step 2808/4680 train 0.802 held-out(self-play z) 0.865 vs true value: mse 0.585
+[value n=60000] step 3276/4680 train 0.801 held-out(self-play z) 0.860 vs true value: mse 0.758
+[value n=60000] step 3744/4680 train 0.820 held-out(self-play z) 0.857 vs true value: mse 0.639
+[value n=60000] step 4212/4680 train 0.843 held-out(self-play z) 0.861 vs true value: mse 0.680
+[value n=60000] step 4680/4680 train 0.795 held-out(self-play z) 0.859 vs true value: mse 0.651
+saved models/value_strong_s0.pt

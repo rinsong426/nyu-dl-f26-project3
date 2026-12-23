@@ -1,0 +1,55 @@
+{
+ "mcts_strong_lam0.0": {
+  "type": "mcts",
+  "lam": 0.0,
+  "sims": 200,
+  "value": "models/value_strong_s0.pt"
+ },
+ "mcts_strong_lam0.25": {
+  "type": "mcts",
+  "lam": 0.25,
+  "sims": 200,
+  "value": "models/value_strong_s0.pt"
+ },
+ "mcts_strong_lam0.5": {
+  "type": "mcts",
+  "lam": 0.5,
+  "sims": 200,
+  "value": "models/value_strong_s0.pt"
+ },
+ "mcts_strong_lam0.75": {
+  "type": "mcts",
+  "lam": 0.75,
+  "sims": 200,
+  "value": "models/value_strong_s0.pt"
+ },
+ "mcts_weak_lam0.0": {
+  "type": "mcts",
+  "lam": 0.0,
+  "sims": 200,
+  "value": "models/value_weak_s0.pt"
+ },
+ "mcts_weak_lam0.25": {
+  "type": "mcts",
+  "lam": 0.25,
+  "sims": 200,
+  "value": "models/value_weak_s0.pt"
+ },
+ "mcts_weak_lam0.5": {
+  "type": "mcts",
+  "lam": 0.5,
+  "sims": 200,
+  "value": "models/value_weak_s0.pt"
+ },
+ "mcts_weak_lam0.75": {
+  "type": "mcts",
+  "lam": 0.75,
+  "sims": 200,
+  "value": "models/value_weak_s0.pt"
+ },
+ "mcts_lam1.0": {
+  "type": "mcts",
+  "lam": 1.0,
+  "sims": 200
+ }
+}

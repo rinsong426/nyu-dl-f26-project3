@@ -1,0 +1,22 @@
+{
+ "rollout_policy": {
+  "type": "rollout"
+ },
+ "policy_net": {
+  "type": "policy"
+ },
+ "value_net_1ply_strong": {
+  "type": "value",
+  "value": "models/value_strong_s0.pt"
+ },
+ "value_net_1ply_weak": {
+  "type": "value",
+  "value": "models/value_weak_s0.pt"
+ },
+ "mcts_uniform_prior_rollouts": {
+  "type": "mcts",
+  "lam": 1.0,
+  "sims": 200,
+  "prior": false
+ }
+}
